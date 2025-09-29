@@ -48,6 +48,7 @@ body {
 
 @media screen and (min-width: 768px) {
 	.container {
+		overflow-x: hidden;
 		max-width: 720px;
 		padding: 0;
 		margin: 0 auto;
@@ -56,12 +57,13 @@ body {
 
 @media screen and (min-width: 1200px) {
 	.container {
+		padding: 0 31px 0 31px;
 		max-width: 11140px;
 	}
 }
 
 @media screen and (min-width: 1920px) {
 	.container {
-		width: 1440px;
+		max-width: 1440px;
 	}
 }

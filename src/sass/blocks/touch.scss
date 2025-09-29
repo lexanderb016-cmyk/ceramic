@@ -1,0 +1,139 @@
+@use "/src/sass/base/variables.scss" as *;
+
+.touch {
+    padding-top: 60px;
+    &__wrapper {
+        margin-top: 59px;
+        flex-wrap: nowrap;
+    }
+    &__img {
+        display: none;
+    }
+    &__fieldset {
+        border: none;
+        margin: 0;
+        padding: 0;
+    }
+    &__label {
+        display: block;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 200%;
+        color: $dark;
+        &:nth-child(2) {
+            margin-top: 8px;
+        }
+    }
+    &__input {
+        color: $dark;
+        border: 1px solid #e2e1e5;
+        border-radius: 2px;
+        padding: 10px 15px;
+        width: 100%;
+        max-width: 340px;
+        height: 48px;
+        &:focus {
+            border: none;
+            outline: 1px solid $dark;
+        }
+        &::placeholder {
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 200%;
+            color: $ul-disabled;
+        }
+    }
+       &__textarea {
+        border: 1px solid #e2e1e5;
+        border-radius: 2px;
+        padding: 10px 15px;
+        width: 100%;
+        height: 132px;
+        resize: none;
+        &:focus {
+            border: none;
+            outline: 1px solid $dark;
+        }
+        &::placeholder {
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 200%;
+            color: $ul-disabled;
+        }
+    }
+     &__check-block {
+        display: flex;
+        align-items: center;
+        margin-top: 20px;
+        a {
+            color: #a22dc6;
+            text-decoration: none;
+            margin-left: 2px;
+        }
+    }
+    &__checkbox {
+        margin-right: 15px;
+        border: 1px solid var(--dark);
+        border-radius: 2px;
+        width: 15px;
+        height: 15px;
+    }
+    &__btn {
+        margin-top: 20px;
+    }
+    &__form-img {
+        display: none;
+    }
+}
+@media screen and (min-width: 768px) {
+    .touch {
+        &__wrapper {
+            position: relative;
+            
+            margin-top: 45px;
+        }
+        &__form {
+            width: 300px;
+        }
+        &__form-img {
+            max-width: 85px;
+            display: block;
+            position: absolute;
+            bottom: 0;
+            right: 0;
+        }
+    }
+}
+@media screen and (min-width: 1200px) {
+    .touch {
+        padding-top: 60px;
+        &__wrapper{
+            margin-top: 80px;
+            gap: 40px;
+        }
+        &__img {
+            display: block;
+        }
+        &__input {
+            &:hover {
+                border: none;
+                outline: 1px solid $dark;
+        }
+            }
+        }
+}
+@media screen and (min-width: 1920px) {
+    .touch {
+        padding-top: 100px;
+        &__wrapper {
+            gap: 147px;
+        }
+        &__fieldset {
+            display: flex;
+            gap: 45px;
+        }
+        &__input-block {
+            width: 300px;
+        }
+    }
+}
