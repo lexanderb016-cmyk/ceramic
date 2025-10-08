@@ -72,11 +72,25 @@
         }
     }
     &__checkbox {
+        appearance: none;
         margin-right: 15px;
-        border: 1px solid var(--dark);
+        border: 1px solid $dark;
         border-radius: 2px;
         width: 15px;
         height: 15px;
+        position: relative;
+        cursor: pointer;
+        &:checked::after {
+        content: "";
+        position: absolute;
+        top: 2px;
+        left: 4px;
+        width: 4px;
+        height: 8px;
+        border: solid $dark;
+        border-width: 0 2px 2px 0;
+        transform: rotate(45deg);
+    }
     }
     &__btn {
         margin-top: 20px;
