@@ -47,9 +47,7 @@
         }
 
     }
-    &__card {
-        padding-bottom: 17px;
-        border: 1px solid $dark;
+    &__card {      
         width: 340px;
         min-height: 275px;
         box-shadow: 5px 5px 10px 0 rgba(0, 0, 0, 0.25);
@@ -57,11 +55,14 @@
         &-img {
             width: 100%;
         }
-        &-description, &-price {
-            margin: 10px 0 0 12px;
+        &-description {
+            padding: 10px 0 17px 12px;
             font-weight: 500;
             font-size: 16px;
+            line-height: 24px;
             color: #000;
+            border: 1px solid $dark;
+            border-top: none;
         }
     }
 }
