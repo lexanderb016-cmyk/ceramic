@@ -19,3 +19,15 @@
     background-color: transparent;
     cursor: pointer;
 }
+
+@mixin angle-decoration {
+    &::before {
+            content: ' ';
+            position: absolute;
+            inset: 0 auto auto 0;
+            width: 200px;
+            height: 200px;
+            border-top: 1px solid $dark;
+            border-left: 1px solid $dark;
+        }
+}

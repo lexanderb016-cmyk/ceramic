@@ -15,7 +15,6 @@
     &:focus {
         border: 1px solid $ceramic;
         outline: 1px solid $ceramic;
-;
     }
 }
 .btn-submit {
@@ -30,6 +29,16 @@
     text-transform: uppercase;
     color: $light;
     cursor: pointer;
+}
+.btn-read {
+    @include button;
+    width: 145px;
+    height: 32px;
+    font-size: 14px;
+    &:focus {
+        border: 1px solid $ceramic;
+        outline: 1px solid $ceramic;
+    }
 }
 @media screen and (min-width: 1200px) {
     .btn-default{
@@ -53,6 +62,12 @@
             border: 1px solid $ceramic;
             outline: 1px solid $ceramic;
         }
+        &:disabled {
+            border: 1px solid $ul-disabled;
+            color: $ul-disabled;
+        }
+    }
+    .btn-submit {
         &:disabled {
             border: 1px solid $ul-disabled;
             color: $ul-disabled;

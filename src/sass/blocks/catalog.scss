@@ -1,4 +1,5 @@
 @use "/src/sass/base/variables.scss" as *;
+@use "/src/sass/base/mixins.scss" as*;
 
 .catalog {
     padding-top: 50px;
@@ -24,8 +25,6 @@
         color: #000;
         border: none;
         background-color: transparent;
-        transition: all 1s;
-
         &.catalog__tab_active {
             &::before {
             content: ' ';
@@ -49,11 +48,11 @@
     }
     &__card {      
         width: 340px;
-        min-height: 275px;
         box-shadow: 5px 5px 10px 0 rgba(0, 0, 0, 0.25);
         background: $light;
         &-img {
             width: 100%;
+            min-height: 225px;
         }
         &-description {
             padding: 10px 0 17px 12px;
@@ -74,29 +73,16 @@
         flex-wrap: wrap;
         gap: 20px;
         margin-top: 70px;
-        margin-left: 10px;
-        &::before {
-            content: ' ';
-            position: absolute;
-            top: -10px;
-            left: -10px;
-            width: 200px;
-            height: 200px;
-            border-top: 1px solid $dark;
-            border-left: 1px solid $dark;
-        }
+        padding: 10px 10px 0 10px;
+        @include angle-decoration;
     }
 }
 
 @media screen and (min-width: 1200px) {
     .catalog__content-item {
         margin-top: 85px;
-        margin-left: 25px;
+        padding: 25px 25px 0 25px;
         gap: 35px;
-        &::before {
-            top: -25px;
-            left: -25px;
-        }
     }
 }
 
