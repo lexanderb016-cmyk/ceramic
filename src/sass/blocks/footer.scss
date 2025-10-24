@@ -1,5 +1,20 @@
 @use "/src/sass/base/variables.scss" as *;
-.footer {
+.footer {  
+    &__input.just-validate-error-field{
+        border: none;
+        border-bottom: 1px solid $ul-error;
+        &::placeholder{
+            color: $ul-error;
+        }
+    }
+    .just-validate-error-field  {
+        border: 1px solid $ul-error;
+    }
+    &__input.just-validate-error-field{
+        color: $ul-error;
+        border: none;
+        border-bottom: 1px solid $ul-error;
+    }
     margin-top: 60px;
     padding: 50px 0 50px 0;
     background-color: $dark;

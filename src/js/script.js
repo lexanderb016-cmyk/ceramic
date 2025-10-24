@@ -5,6 +5,7 @@ import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 import "/src/sass/style.scss";
+import JustValidate from 'just-validate';
 
 const burger = document.querySelector(".burger"),
 	close = document.querySelector(".header__menu-close"),
@@ -64,4 +65,81 @@ try {
   },
    modules: [Navigation, Pagination],
 });  
+} catch (e) {}
+
+try {
+  const validator = new JustValidate(".touch__form form");
+  validator
+  .addField('#name', [
+    {
+      rule: 'required',
+      errorMessage: "Please fill the name",
+    },
+    {
+      rule: 'minLength',
+      value: 2,
+      errorMessage: 'Minimum 2 characters required',
+    },
+  ])
+    .addField('#email', [
+    {
+      rule: 'required',
+      errorMessage: 'Email is required',
+    },
+    {
+      rule: 'email',
+      errorMessage: 'Enter a valid email address',
+    },
+  ])
+      .addField('#questions', [
+    {
+      rule: 'required',
+      errorMessage: 'Please enter your question',
+    },
+    {
+      rule: 'minLength',
+      value: 5,
+      errorMessage: 'Minimum 5 characters required',
+    }
+  ], {
+    errorsContainer: document.querySelector('#questions')
+    .parentElement.parentElement.querySelector('.error-message'),
+  })
+        .addField('#checkbox', [
+    {
+      rule: 'required',
+      errorMessage: 'You must agree to continue',
+    },
+  ], {
+    errorsContainer: document.querySelector('#checkbox')
+    .parentElement.parentElement.querySelector('.checkbox-error-message'),
+  })
+  
+} catch (e) {}
+
+try {
+  const validator = new JustValidate(".footer__form form");
+  validator
+    .addField('#footer__email', [
+    {
+      rule: 'required',
+      errorMessage: 'Email is required',
+    },
+    {
+      rule: 'email',
+      errorMessage: 'Enter a valid email address',
+    },
+  ], {
+    errorsContainer: document.querySelector('#footer__email')
+    .parentElement.parentElement.querySelector('.footer-error-message'),
+  })
+  .addField('#footer__checkbox', [
+    {
+      rule: 'required',
+      errorMessage: 'You must agree to continue',
+    },
+  ], {
+    errorsContainer: document.querySelector('#footer__checkbox')
+    .parentElement.parentElement.querySelector('.footer-checkbox-error-message'),
+  })
 } catch (e) {}
