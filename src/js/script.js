@@ -127,7 +127,7 @@ try {
 					console.log("Success", data);
 					form.reset();
 				});
-		});;
+		});
 } catch (e) {}
 
 try {
